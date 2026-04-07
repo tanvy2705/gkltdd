@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "136839779396",
+    "project_id": "noteapp-tanvy",
+    "storage_bucket": "noteapp-tanvy.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:136839779396:android:ccfe338ada9134f4c79811",
+        "android_client_info": {
+          "package_name": "com.example.noteapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBf3CrUAGCb6d2zQ2821V_Ae9yYbuDhltA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:136839779396:android:1c73a86ea1be70b3c79811",
+        "android_client_info": {
+          "package_name": "com.taskflow.cupcakeapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBf3CrUAGCb6d2zQ2821V_Ae9yYbuDhltA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
